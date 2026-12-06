@@ -24,7 +24,7 @@ from datetime import datetime, timezone
 # inital app configuration
 st.set_page_config(
     page_title = "RouteRadar",
-    page_icon = "👽",
+    page_icon = "🚂",
     layout = "wide"
 )
 
