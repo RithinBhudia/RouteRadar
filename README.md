@@ -2,6 +2,8 @@
 
 **London Underground service status insights for everyday commmuters.**
 
+🚂 **[Live Dashboard](https://routeradar.streamlit.app/)** 🚂
+
 RouteRadar is an interactive Streamlit dashboard supported by a Python, SQL and DuckDB data pipeline. It combines the current Transport for London (TfL) **API status information**, retrieved directly from the TfL A Unified API and refreshed every five minutes while the dashboard is open. The historical service status records help users explore reported restrictions across London's Underground network.
 
 *(Previously, the dashboard displayed the most recently saved TfL API snapshot from the DuckDB database, rather than retrieving updated statuses directly from the API.)*
